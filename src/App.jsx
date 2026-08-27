@@ -1,9 +1,3 @@
-function App() {
-  return (
-    <div>
-      <h1>Blank React Project</h1>
-    </div>
-  );
-}
+const App = () => <h1>Our First Test</h1>;
 
 export default App;
